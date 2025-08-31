@@ -1,0 +1,254 @@
+@import url("https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Playwrite+MX+Guides&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  font-family: "Amiri", serif;
+}
+:root {
+  --main-color: #00786f;
+  --secan-color: gray;
+}
+html {
+  font-size: 10px;
+}
+.contener {
+  width: 80%;
+  margin: 10px 10%;
+  background-color: white;
+  height: 100vh;
+}
+.contener nav {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  height: 8rem;
+  justify-content: space-between;
+}
+
+.contener nav .logo h1 {
+  font-weight: 700;
+  font-size: 2rem;
+  color: var(--main-color);
+}
+.contener nav ul {
+  width: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.contener nav ul li a {
+  color: var(--secan-color);
+  font-size: 1.5rem;
+}
+.contener nav button {
+  padding: 8px 10px;
+  color: white;
+  background-color: var(--main-color);
+  outline: none;
+  border: none;
+  border-radius: 7px;
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+.contener nav button:hover,
+.hero button:hover,
+.hero select:hover {
+  background-color: #00a79b;
+}
+.hero {
+  width: 100%;
+  height: auto;
+  text-align: center;
+}
+.hero h1 {
+  font-size: 3.5rem;
+  color: var(--main-color);
+}
+.hero p {
+  font-size: 1.8rem;
+  color: black;
+  margin-bottom: 60px;
+}
+.hero select,
+.hero button {
+  padding: 2px 9px;
+  color: white;
+  background-color: var(--main-color);
+  outline: none;
+  border: none;
+  border-radius: 3px;
+  font-size: 1.5rem;
+}
+.hero input {
+  width: 25rem;
+  height: 2.6rem;
+}
+.boxes {
+  width: 100%;
+  margin-top: 80px;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;flex-wrap: wrap;
+  gap: 7rem;
+}
+.boxes .box {
+  width: 25rem;
+ 
+  text-align: center;
+  background-color: #71c7c1;
+  border-radius: 3px;
+}
+.boxes .box h2 {
+  font-size: 1.6rem;
+  margin-bottom: -5px;
+}
+.boxes .box p {
+  color: var(--main-color);
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+.course {
+  width: 80%;
+  margin: 10px auto;
+}
+.course h2 {
+  font-size: 2.6rem;
+}
+.course .p {
+  font-size: 1.5rem;
+  margin-bottom: -10px;
+}
+
+.course .course-boxes {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 20px 0px;
+}
+.course .course-box h3 {
+  font-size: 1.5rem;
+}
+.course .course-box p {
+  font-size: 1.3rem;
+  margin-top: -5px;
+  margin-bottom: 5px;
+}
+.course-boxes .course-box {
+  flex-flow: 155px;
+  flex-grow: 1;
+  width: 200px;
+  margin: 5px 5px;
+  border-radius: 4px;
+  text-align: center;
+  overflow: hidden;
+  box-shadow: 0 0 1px 1px rgb(217, 217, 217);
+  background-color: rgb(255, 255, 255);
+}
+.course .course-boxes .course-box img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  object-position: center;
+}
+.title{
+    margin:10px 10%;font-size: 2rem;
+}
+.read-blug {
+  width: 80%;margin: auto !important;
+  height: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px auto;
+  margin-left: 20px;
+  text-align: center;
+  flex-wrap: wrap;
+}
+.read-blug .read {
+  background-color: rgb(255, 255, 255);
+  margin: 1px;
+  flex-flow: 155px;
+  flex-grow: 1;
+  width: 200px;
+  box-shadow: 0 0 4px 2px rgb(230, 230, 230);
+}
+
+.read-blug .read h6 {
+  display: flex;
+  font-size: 1.5rem;
+  align-items: start;
+  color: gray;
+}
+.read-blug .read p {
+  font-size: 1.2rem;
+  color: black;
+  font-weight: 600;
+}
+
+.read-blug .read a {
+  display: flex;
+  align-items: start;
+  font-size: 1.7rem;
+  padding: 0 10px;
+}
+.read-blug .read img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.subscribe {
+  max-width: 700px;
+  flex-flow: 205px;
+ 
+margin: 10px auto;
+  height: auto;
+  border-radius: 10px;
+  padding: 20px;
+  
+  text-align: center;
+  margin-left: auto;
+  background-color: var(--main-color);
+}
+.subscribe h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: white;
+}
+.subscribe p {
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: rgb(170, 170, 170);
+}
+.subscribe input {
+  width: 200px;
+  height: 3rem;
+  padding: 0 10px;
+}
+.subscribe button {
+  background-color: orangered;
+  padding: 3px 10px;
+  outline: none;
+  color: white;
+  border: none;
+  border-radius: 3px;
+}
+.subscribe .input {
+  margin: 20px;
+}
+footer {
+  text-align: center;
+  margin: auto;
+  font-size: 1.7rem;
+  font-weight: 500;
+}
+
+@media screen and (max-width: 788px) {
+  nav ul {
+    gap: 10px;
+  }
+}
